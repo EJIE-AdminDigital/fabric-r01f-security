@@ -1,14 +1,14 @@
-package r01f.securitycontext.bearer;
+package r01f.security.bearer;
 
 import java.util.HashMap;
 import java.util.Map;
 
 import lombok.extern.slf4j.Slf4j;
 import r01f.oids.SecurityIDs.SecurityToken;
-import r01f.securitycontext.bearer.utils.R01FBearerConstants;
+import r01f.security.bearer.utils.R01FBearerConstants;
 
 /**
- * R01FBearerSecurityContextProvider
+ * R01FBearerHeaderGenerator
  * -----------------------------------------------------------------------------
  * Bearer token security context provider for r01f security context.
  *
@@ -23,7 +23,7 @@ import r01f.securitycontext.bearer.utils.R01FBearerConstants;
  * Since: 1.0
  */
 @Slf4j
-public class R01FBearerSecurityContextProvider {
+public class R01FBearerHeaderGenerator {
 
 //////////////////////////////////////////////////////////////////////////////
 // HEADER GENERATION

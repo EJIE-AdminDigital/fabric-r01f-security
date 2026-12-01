@@ -32,12 +32,6 @@
 			<version>${r01f.base.version}</version>
 		</dependency>
 
-		<dependency>
-			<groupId>r01.fabric.base.properties</groupId>
-			<artifactId>r01fPropertiesClasses</artifactId>
-			<version>${r01f.base.version}</version>
-		</dependency>
-
     	<!-- ///////////////////////////////////////// -->
 		<!-- R01F: XML                                -->
 		<!-- ///////////////////////////////////////// -->

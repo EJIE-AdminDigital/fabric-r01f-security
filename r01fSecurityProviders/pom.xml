@@ -34,5 +34,6 @@
 		<module>r01fSecurityOAuthProviderClasses</module>
 		<module>r01fSecurityApiKeyProviderClasses</module>
 		<module>r01fSecurityBearerProviderClasses</module>
+		<module>r01fSecurityBasicAuthProviderClasses</module>
 	</modules>
 </project>

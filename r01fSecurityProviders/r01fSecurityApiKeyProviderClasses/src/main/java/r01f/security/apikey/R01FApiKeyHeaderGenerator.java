@@ -1,4 +1,4 @@
-package r01f.securitycontext.apikey;
+package r01f.security.apikey;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -6,7 +6,7 @@ import java.util.Map;
 import lombok.extern.slf4j.Slf4j;
 
 /**
- * R01FApiKeySecurityContextProvider
+ * R01FApiKeyHeaderGenerator
  * -----------------------------------------------------------------------------
  * API Key security context provider for r01f security context.
  *
@@ -21,7 +21,7 @@ import lombok.extern.slf4j.Slf4j;
  * Since: 1.0
  */
 @Slf4j
-public class R01FApiKeySecurityContextProvider {
+public class R01FApiKeyHeaderGenerator {
 
 //////////////////////////////////////////////////////////////////////////////
 // HEADER GENERATION

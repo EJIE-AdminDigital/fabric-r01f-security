@@ -450,12 +450,12 @@
 			<id>batsdlc</id>
 			<properties>
 
+				<!-- Unified version for all r01f artifacts -->
+				<r01f.version>0.5.30</r01f.version>
+
 				<!--  Revion version for all modules -->
 				<!-- <revision>${r01f.version}</revision> -->
-				<revision>0.5.20</revision>
-
-				<!-- Unified version for all r01f artifacts -->
-				<r01f.version>${revision}</r01f.version>
+				<revision>0.5.30</revision>
 
 				<!-- Dependencies versions -->
 				<r01f.base.version>${r01f.version}</r01f.base.version>
